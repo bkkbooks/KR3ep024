@@ -1,0 +1,944 @@
+canonical_identifier: bkk:krp/KR3ep024/v1
+canonical_location: https://kanripo.org/bkk/KR3ep024/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 丁甘仁醫案
+  identifiers:
+    krp: KR3ep024
+  tags:
+    kr-categories: KR3ep
+    tls-dates: dat02200
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep024.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ep024_000.yaml, hash: 'sha256:7eae9f44cc1cc026876c555835ce5c4f7858e4cbdd7a91bcef2a358044937e11'}
+  - {seq: 1, filename: KR3ep024_001.yaml, hash: 'sha256:647883331266cbf5917259946732e25cb37b34f0b7073d2400743c0a4dd9c764'}
+  - {seq: 2, filename: KR3ep024_002.yaml, hash: 'sha256:0ef5666e0b3ba96830aaf7113df30b72050a7225ee7146ad1922a2dabd3154d6'}
+  - {seq: 3, filename: KR3ep024_003.yaml, hash: 'sha256:e6317827298ffb0e6f718dd454c553a9f3de00934c6640d25f0670f48adfe849'}
+  - {seq: 4, filename: KR3ep024_004.yaml, hash: 'sha256:75e85fcfb6eec02c203f21f7f4b75704df1829c6c90b4f1eaba01e77e000b053'}
+  - {seq: 5, filename: KR3ep024_005.yaml, hash: 'sha256:580bd3517457b9737f021e1e7558ccdda749e6b92d104ab9e286f390b44200be'}
+  - {seq: 6, filename: KR3ep024_006.yaml, hash: 'sha256:32b055617edd993ddea5c01c08b2a01f3cd54e8bb4891fecdd6ce3e6c2a5bf46'}
+  - {seq: 7, filename: KR3ep024_007.yaml, hash: 'sha256:74c4548746886d04c0ba2a56f36ab31a2405acb2427c591333c441cf3495a1d1'}
+  - {seq: 8, filename: KR3ep024_008.yaml, hash: 'sha256:c6388497f7321dadba4f95eff03db8b6d1d6b05d9b34e24e4787aeed2e4d9b70'}
+  - {seq: 0, filename: KR3ep024_000.yaml, hash: 'sha256:7eae9f44cc1cc026876c555835ce5c4f7858e4cbdd7a91bcef2a358044937e11'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ep024_000.markers.yaml, hash: 'sha256:ccc7e3c9673f6fd8426b3784f180fffcbe7cbcdd0f8be9692b9150196c815b99'}
+  - {seq: 1, role: markers, filename: assets/KR3ep024_001.markers.yaml, hash: 'sha256:77b1c256a1ee39678924aa1bb763923e87252c2201711302a3c190d0e03afd7b'}
+  - {seq: 2, role: markers, filename: assets/KR3ep024_002.markers.yaml, hash: 'sha256:1aea4cff3c11d6bc51a8d55c9d9e07b5b5ab9c920c80d2f21b4682606833694b'}
+  - {seq: 3, role: markers, filename: assets/KR3ep024_003.markers.yaml, hash: 'sha256:cc92b5f8ef2e27a4c4d23cb651b4ed486771e04eb367dc40370199d44dea8a04'}
+  - {seq: 4, role: markers, filename: assets/KR3ep024_004.markers.yaml, hash: 'sha256:c3b6956c05d913dee1dcd308b84e6e187e2fbe34f41041687c73519fc93a69af'}
+  - {seq: 5, role: markers, filename: assets/KR3ep024_005.markers.yaml, hash: 'sha256:80d47fdf541a029df9820e6300a328497764d47af1b0230f9b2ababe4554efcc'}
+  - {seq: 6, role: markers, filename: assets/KR3ep024_006.markers.yaml, hash: 'sha256:5d08cc56836a5bf0bd099e6daf47611ea560868fa8983edd2640cc70e63f0d5d'}
+  - {seq: 7, role: markers, filename: assets/KR3ep024_007.markers.yaml, hash: 'sha256:450e29ef7a6642ed494ecefbe70eea4df204784c7cf85b40513d948902152e2e'}
+  - {seq: 8, role: markers, filename: assets/KR3ep024_008.markers.yaml, hash: 'sha256:4be62a0c57e83844d79fe561851c397e833a4481fc12826f11b6de269045429a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ep024_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 334
+  label: 馬序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep024_jc_000-d3.h1s1
+    span:
+    - front
+    - 334
+    - 1157
+  label: 王序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep024_jc_000-d4.h1s1
+    span:
+    - front
+    - 1157
+    - 1780
+  label: 夏序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep024_jc_000-d5.h1s1
+    span:
+    - front
+    - 1780
+    - 1988
+  label: 王序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep024_jc_000-d6.h1s1
+    span:
+    - front
+    - 1988
+    - 2542
+  label: 曹序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep024_jc_000-d7.h1s1
+    span:
+    - front
+    - 2542
+    - 2827
+  label: 許序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep024_jc_000-d8.h1s1
+    span:
+    - front
+    - 2827
+    - 3036
+  label: 陶序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep024_jc_000-d9.h1s1
+    span:
+    - front
+    - 3036
+    - 3582
+  label: 秦序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep024_jc_000-d10.h1s1
+    span:
+    - body
+    - 0
+    - 655
+  label: 丁甘仁先生別傳
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ep024_jc_001-d11.h1s1
+    span:
+    - body
+    - 0
+    - 24542
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ep024_jc_001-d11d2
+    span:
+    - body
+    - 2
+    - 3635
+  label: 傷寒案
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep024_jc_001-d11d3
+    span:
+    - body
+    - 3635
+    - 10129
+  label: 風溫案
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep024_jc_001-d11d4
+    span:
+    - body
+    - 10129
+    - 13579
+  label: 暑溫案
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep024_jc_001-d11d5
+    span:
+    - body
+    - 13579
+    - 23372
+  label: 濕溫案
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ep024_jc_001-d11d6
+    span:
+    - body
+    - 23372
+    - 24542
+  label: 痙症案
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ep024_jc_002-d12.h1s1
+    span:
+    - body
+    - 0
+    - 10568
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ep024_jc_002-d12d2
+    span:
+    - body
+    - 2
+    - 1928
+  label: 霍亂案
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ep024_jc_002-d12d3
+    span:
+    - body
+    - 1928
+    - 3504
+  label: 泄瀉案
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ep024_jc_002-d12d4
+    span:
+    - body
+    - 3504
+    - 7132
+  label: 痢疾案
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ep024_jc_002-d12d5
+    span:
+    - body
+    - 7132
+    - 8795
+  label: 瘧疾案
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ep024_jc_002-d12d6
+    span:
+    - body
+    - 8795
+    - 10568
+  label: 喉痧案
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ep024_jc_002-d12.d6d36
+    span:
+    - body
+    - 10029
+    - 10208
+  label: 附白喉案
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ep024_jc_002-d12.d6d37
+    span:
+    - body
+    - 10208
+    - 10568
+  label: 附痧後案
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ep024_jc_003-d13.h1s1
+    span:
+    - body
+    - 0
+    - 10353
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ep024_jc_003-d13d2
+    span:
+    - body
+    - 2
+    - 2394
+  label: 中風案
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep024_jc_003-d13d3
+    span:
+    - body
+    - 2394
+    - 3932
+  label: 類中案
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep024_jc_003-d13d4
+    span:
+    - body
+    - 3932
+    - 6117
+  label: 神志案
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep024_jc_003-d13d5
+    span:
+    - body
+    - 6117
+    - 10353
+  label: 內傷雜病案
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ep024_jc_003-d13.d5d60
+    span:
+    - body
+    - 8176
+    - 8753
+  label: 附不寐案
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ep024_jc_003-d13.d5d61
+    span:
+    - body
+    - 8753
+    - 9530
+  label: 附肝氣肝陽案
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ep024_jc_003-d13.d5d62
+    span:
+    - body
+    - 9530
+    - 10353
+  label: 附頭痛眩暈案
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ep024_jc_004-d14.h1s1
+    span:
+    - body
+    - 0
+    - 12163
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ep024_jc_004-d14d2
+    span:
+    - body
+    - 2
+    - 7544
+  label: 咳嗽案
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ep024_jc_004-d14.d2d124
+    span:
+    - body
+    - 3822
+    - 7544
+  label: 附痰飲哮喘案
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ep024_jc_004-d14d3
+    span:
+    - body
+    - 7544
+    - 8540
+  label: 肺癰案
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ep024_jc_004-d14d4
+    span:
+    - body
+    - 8540
+    - 12163
+  label: 吐血案
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15.h1s1
+    span:
+    - body
+    - 0
+    - 17250
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15d2
+    span:
+    - body
+    - 2
+    - 4967
+  label: 痿痹案
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15d3
+    span:
+    - body
+    - 4967
+    - 8135
+  label: 諸痛案
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15.d3d2
+    span:
+    - body
+    - 4970
+    - 7140
+  label: 脘脅痛
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15.d3d3
+    span:
+    - body
+    - 7140
+    - 7931
+  label: 少腹痛
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15.d3d4
+    span:
+    - body
+    - 7931
+    - 8135
+  label: 蟲痛
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15d4
+    span:
+    - body
+    - 8135
+    - 9046
+  label: 消渴案
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15d5
+    span:
+    - body
+    - 9046
+    - 13876
+  label: 腫脹案
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15.d5d86
+    span:
+    - body
+    - 12100
+    - 13876
+  label: 附腫脹概論
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15d6
+    span:
+    - body
+    - 13876
+    - 14704
+  label: 腳氣案
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15d7
+    span:
+    - body
+    - 14704
+    - 16740
+  label: 黃疸案
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ep024_jc_005-d15d8
+    span:
+    - body
+    - 16740
+    - 17250
+  label: 呃噯案
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep024_jc_006-d16.h1s1
+    span:
+    - body
+    - 0
+    - 5266
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ep024_jc_006-d16d2
+    span:
+    - body
+    - 2
+    - 857
+  label: 疝氣案
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep024_jc_006-d16d3
+    span:
+    - body
+    - 857
+    - 1246
+  label: 癃閉案
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep024_jc_006-d16d4
+    span:
+    - body
+    - 1246
+    - 1595
+  label: 遺精案
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep024_jc_006-d16d5
+    span:
+    - body
+    - 1595
+    - 2422
+  label: 癥瘕案
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep024_jc_006-d16d6
+    span:
+    - body
+    - 2422
+    - 2954
+  label: 淋濁案
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep024_jc_006-d16.d6d12
+    span:
+    - body
+    - 2701
+    - 2954
+  label: 附毒症案
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ep024_jc_006-d16d7
+    span:
+    - body
+    - 2954
+    - 3766
+  label: 便血案
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep024_jc_006-d16d8
+    span:
+    - body
+    - 3766
+    - 5002
+  label: 溲血案
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ep024_jc_006-d16d9
+    span:
+    - body
+    - 5002
+    - 5266
+  label: 衄血案
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ep024_jc_007-d17.h1s1
+    span:
+    - body
+    - 0
+    - 7511
+  label: 卷七
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3ep024_jc_007-d17d2
+    span:
+    - body
+    - 2
+    - 1945
+  label: 調經案
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ep024_jc_007-d17d3
+    span:
+    - body
+    - 1945
+    - 2707
+  label: 崩漏案
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ep024_jc_007-d17d4
+    span:
+    - body
+    - 2707
+    - 3106
+  label: 帶下案
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ep024_jc_007-d17d5
+    span:
+    - body
+    - 3106
+    - 4351
+  label: 胎前案
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ep024_jc_007-d17d6
+    span:
+    - body
+    - 4351
+    - 7511
+  label: 產後案
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.h1s1
+    span:
+    - body
+    - 0
+    - 10191
+  label: 卷八
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18d2
+    span:
+    - body
+    - 2
+    - 10191
+  label: 外科案
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d2
+    span:
+    - body
+    - 5
+    - 752
+  label: 腦疽
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d3
+    span:
+    - body
+    - 752
+    - 1214
+  label: 夭疽
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d4
+    span:
+    - body
+    - 1214
+    - 1964
+  label: 骨槽風
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d5
+    span:
+    - body
+    - 1964
+    - 2104
+  label: 牙疳
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d6
+    span:
+    - body
+    - 2104
+    - 2208
+  label: 牙岩
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d7
+    span:
+    - body
+    - 2208
+    - 3875
+  label: 大頭瘟
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d8
+    span:
+    - body
+    - 3875
+    - 3969
+  label: 時毒
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d9
+    span:
+    - body
+    - 3969
+    - 4804
+  label: 瘰癧
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d10
+    span:
+    - body
+    - 4804
+    - 5033
+  label: 痰核
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d11
+    span:
+    - body
+    - 5033
+    - 5393
+  label: 痰毒
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d12
+    span:
+    - body
+    - 5393
+    - 5524
+  label: 痰瘤
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d13
+    span:
+    - body
+    - 5524
+    - 5638
+  label: 血瘤
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d14
+    span:
+    - body
+    - 5638
+    - 5823
+  label: 氣癭
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d15
+    span:
+    - body
+    - 5823
+    - 7684
+  label: 發背
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d16
+    span:
+    - body
+    - 7684
+    - 8644
+  label: 乳岩
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d17
+    span:
+    - body
+    - 8644
+    - 8896
+  label: 肝疽
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d18
+    span:
+    - body
+    - 8896
+    - 9046
+  label: 肺疽
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d19
+    span:
+    - body
+    - 9046
+    - 9156
+  label: 鼻痔
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d20
+    span:
+    - body
+    - 9156
+    - 9269
+  label: 鼻疳
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d21
+    span:
+    - body
+    - 9269
+    - 9394
+  label: 疔瘡
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d22
+    span:
+    - body
+    - 9394
+    - 9501
+  label: 濕瘡
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d23
+    span:
+    - body
+    - 9501
+    - 9724
+  label: 痔瘡
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ep024_jc_008-d18.d2d24
+    span:
+    - body
+    - 9724
+    - 10191
+  label: 縮腳陰痰
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3ep024_jc_000-d19.h1s1
+    span:
+    - body
+    - 0
+    - 1852
+  label: 膏方
+  type: section
+  level: 1
+hash: sha256:e5ce107ddeadcf22209b9244e31cf08efac2f12953dacd65b52617d36d86b2c0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
